@@ -19,6 +19,12 @@ This creates a config file for example.com with the DC at 127.0.0.1 with some he
 
 # Gudies
 
+## Configuring
+
 * [[Setup on External Hosting]]
 * [[Restricting to Set Groups]]
 * [[Restricting to Set OUs]]
+
+## Using with Other Gems
+
+* [[CanCan]]
