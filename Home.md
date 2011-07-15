@@ -25,6 +25,13 @@ This creates a config file for example.com with the DC at 127.0.0.1 with some he
 * [[Restricting to Set Groups]]
 * [[Restricting to Set OUs]]
 
+## Generators
+
+* [[Config Generator]]
+* [[Sessions Generator]]
+* [[User Model Generator]]
+* [[Running all the Generators]]
+
 ## Using with Other Gems
 
-* [[CanCan]]
+* [[Using with CanCan]]
