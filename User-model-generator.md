@@ -15,3 +15,5 @@ If you leave these options off the generator defaults to `user` and `create_user
 ## app/models/{model_name}.rb
 
 Empty model which includes Adauth::UserModel
+
+See [[UserModel]] for the methods provided.
