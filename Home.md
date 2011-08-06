@@ -36,6 +36,11 @@ This creates a config file for example.com with the DC at 127.0.0.1 with some he
 
 * [[UserModel]]
 
+## Developing
+
+* [Documentation](http://rubydoc.info/github/Arcath/Adauth/master/frames)
+* [[Running the Tests]]
+
 ## Using with Other Gems
 
 * [[Using with CanCan]]
