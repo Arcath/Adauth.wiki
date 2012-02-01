@@ -37,3 +37,11 @@ Port isn't always necessary as adauth defaults to _389_ which is the default lda
 This can be set to an array of group names which __can login to your app__. This allows you to control access through active directory and removes the need for you to do any user administration in app.
 
 For example if you had the groups "Warehouse Staff", "Finance Staff" and "Customer Services" and you only wanted "Warehouse Staff" and "Finance Staff" to be able to login then you would set allowed groups to `["Warehouse Staff", "Finance Staff"]` this makes adauth check group memberships if a valid user is found. This means that if someone in the "IT Support" group logins in with a valid username and password combo adauth will return the same as if they had got their password wrong.
+
+## denied_groups
+
+This works in the same way as __allowed_groups__ only in reverse, groups listed in this array will fail to login. Like all windows permissions a denied permission comes before an allowed.
+
+## allowed_ous and denied_ous
+
+These work in exactly the same way as their group based counterparts.
