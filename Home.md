@@ -17,7 +17,7 @@ You then need to run the config generator to create the adauth intializer file. 
 
 This creates a config file for example.com with the DC at 127.0.0.1 with some helpful comments for each value. See [[Configuring]] for more info on each value.
 
-# Gudies
+# Guides
 
 ## Configuring
 
