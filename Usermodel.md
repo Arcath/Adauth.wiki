@@ -7,6 +7,7 @@ The [[User model generator]] creates an empty model for you with the migration f
 * login:string
 * group_strings:string
 * name:string
+* ou_strings:string
 
 To get the methods in your model you need to include the Adauth::UserModel module in your class. TO do this add 
 
