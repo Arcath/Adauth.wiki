@@ -19,6 +19,8 @@ This creates a config file for example.com with the DC at 127.0.0.1 with some he
 
 # Guides
 
+* [[Migrating from 1.x to 2.x]]
+
 ## Configuring
 
 * [[Setup on External Hosting]]
