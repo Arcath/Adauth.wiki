@@ -30,6 +30,10 @@ If you would rather restrict users based on their group memberships see the allo
 
 Port isn't always necessary as adauth defaults to _389_ which is the default ldap port. Obviosuly if you are accessing ldap from the outside its a lot safer to use a non standard port and you will need to change this.
 
+## query_user and query_password
+
+The user used to query AD, most users have read access to AD but most will only be able to change their own object so for all of Adauth's editing functions to work you will need to use an elevated user (use administrator at your own risk).
+
 # Other Variables
 
 ## allowed_groups
