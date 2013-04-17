@@ -5,9 +5,9 @@ Adauth's UserModel provides a few useful methods which it uses in the generated 
 The [[User model generator]] creates an empty model for you with the migration for all the fields it needs. If you want to create this model manually or want to add this functionality to an existing model you first need to create a migration which adds these fields to your user model:
 
 * login:string
-* group_strings:string
+* group_strings:text
 * name:string
-* ou_strings:string
+* ou_strings:text
 
 To get the methods in your model you need to include the Adauth::UserModel module in your class. TO do this add 
 
