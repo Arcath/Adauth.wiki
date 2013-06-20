@@ -16,12 +16,10 @@
 
 * [[Config Generator]]
 * [[Sessions Generator]]
-* [[User Model Generator]]
-* [[Running all the Generators]]
 
-### Methods
+### Models
 
-* [[UserModel]]
+* [[ModelBridge]]
 
 ### Developing
 
