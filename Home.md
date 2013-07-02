@@ -26,17 +26,15 @@ This creates a config file for example.com with the DC at 127.0.0.1 with some he
 * [[Setup on External Hosting]]
 * [[Restricting to Set Groups]]
 * [[Restricting to Set OUs]]
+* [[Using with cancan]]
 
 ## Generators
 
-* [[Config Generator]]
 * [[Sessions Generator]]
-* [[User Model Generator]]
-* [[Running all the Generators]]
 
-## Methods
+## Models
 
-* [[UserModel]]
+* [[ModelBridge]]
 
 ## Developing
 

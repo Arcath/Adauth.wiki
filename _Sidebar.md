@@ -1,5 +1,3 @@
-**The Wiki is being re-written for Adauth 2.0.0 some pages maybe wrong for either 2.0.0 or 1.2.1**
-
 ## Documentation
 
 * [[Configuring]]
@@ -11,6 +9,7 @@
 * [[Setup on External Hosting]]
 * [[Restricting to Set Groups]]
 * [[Restricting to Set OUs]]
+* [[Using with cancan]]
 
 ### Generators
 
