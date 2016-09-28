@@ -36,7 +36,7 @@ The format for each line is:
 
 ## AdauthSearchField
 
-The tells ModelBridge which field to use as the "key", normally wants to be set to username or something similar.
+This tells ModelBridge which field to use as the "key", normally wants to be set to username or something similar.
 
 The format for this is:
 
